@@ -25,16 +25,22 @@ cask "lorekeel" do
 
   # Everything the player accumulates lives under the bundle identifier: save
   # files, packages downloaded from the archive, reference images, generated
-  # illustrations, conversation logs, and the .env holding the LLM API keys.
-  # `brew uninstall --zap` therefore destroys the player's saves and their API
-  # keys -- which is what zap means, and why it is opt-in rather than part of
-  # uninstall.
+  # illustrations, conversation logs, and the .env with non-secret settings.
+  # `brew uninstall --zap` therefore destroys the player's saves -- which is
+  # what zap means, and why it is opt-in rather than part of uninstall.
+  #
+  # API keys are NOT removed by zap. Since 0.7.0 they live in the macOS
+  # Keychain (service "jp.lorekeel.app", one item per key), which a cask
+  # cannot clear. Players delete them in the app (Settings -> AI Model ->
+  # Delete all saved API keys) or in Keychain Access; README and PRIVACY.md say
+  # so.
   #
   # The jp.kataribe.app paths are listed too: the app was renamed in 2026-08,
   # and on first launch it *copies* (does not move) the old folder into the new
-  # one, so a player who upgraded has data in both places. Zapping only the new
-  # identifier would leave saves and API keys behind after the user asked for
-  # everything to be removed.
+  # one, so a player who upgraded has data in both places. The old folder's .env
+  # can still hold API keys in plain text from before 0.7.0, so zapping only the
+  # new identifier would leave them behind after the user asked for everything
+  # to be removed.
   zap trash: [
     "~/Library/Application Support/jp.kataribe.app",
     "~/Library/Application Support/jp.lorekeel.app",
