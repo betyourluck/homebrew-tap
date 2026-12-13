@@ -1,8 +1,8 @@
 cask "apppromovideo" do
   # v0.1.0 shipped unsigned (the release workflow had no Apple secrets yet), so
   # this cask starts at v0.1.1, the first release that is signed and notarized.
-  version "0.1.4"
-  sha256 "41f484389a05c0d895b7617c05cb5827aa0aa4c09e4b5122e845a094b12ad7b7"
+  version "0.2.0"
+  sha256 "e653c92d97321c822f408f9054b1010badeacea1364508c8bc819423bfd80284"
 
   url "https://github.com/betyourluck/AppPromoVideo/releases/download/v#{version}/AppPromoVideo_#{version}_aarch64.dmg"
   name "Outcasts AppPromoVideo"
