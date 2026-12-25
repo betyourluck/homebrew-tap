@@ -1,8 +1,8 @@
 cask "lorekeel" do
   # v0.5.16 and earlier shipped as "Kataribe" (different .app name, different
   # bundle identifier), so this cask starts at the first Lorekeel-named release.
-  version "0.7.12"
-  sha256 "0c734614ba0ba7b83dd8cd8970062945465eb724d70d440d316173d55a247b5a"
+  version "0.8.0"
+  sha256 "bc1e263e22f359f4e8a2be60262882213d8b1c6c1ed18de59d7bb253a6c29463"
 
   url "https://github.com/betyourluck/Lorekeel/releases/download/v#{version}/Lorekeel_#{version}_aarch64.dmg"
   name "Lorekeel"
