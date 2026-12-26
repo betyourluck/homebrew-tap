@@ -1,6 +1,6 @@
 cask "fuseforks" do
-  version "0.9.0"
-  sha256 "ef4740ebaef01dbc4f82a84c37c2f83c4b904a0bd8d9b115d46cb193fc1238a0"
+  version "0.9.1"
+  sha256 "b4a7954a0a1eee066959065a725195f873c75179fc48c5cbecaf9c8262818811"
 
   url "https://github.com/betyourluck/Fuseforks/releases/download/v#{version}/fuseforks_#{version}_aarch64.dmg"
   name "Outcasts Fuseforks"
